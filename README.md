@@ -1,54 +1,33 @@
-<h1 align="center">🐧 My Linux Journey</h1>
+<div align="center">
 
-<p align="center">
-  <i>From "what's a terminal?" to running servers, one command at a time.</i>
-</p>
+# 🐧 Linux Journey
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</p>
+**learning linux in public. messy notes, broken commands, working scripts.**
+
+![Made with Bash](https://img.shields.io/badge/made%20with-bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Status](https://img.shields.io/badge/status-learning-orange?style=flat-square)
+![PRs](https://img.shields.io/badge/tips-welcome-brightgreen?style=flat-square)
+
+</div>
 
 ---
 
-## 🎯 Why this repo?
-I'm learning Linux in public on my way to becoming a **Cloud/DevOps Engineer**. Everything here is written in plain words, so if I understand it, you will too.
+### 🧭 Navigate
+📝 [Notes](./notes) · 🧪 [Labs](./labs) · ⚙️ [Scripts](./scripts) · 📋 [Cheatsheet](./cheatsheet.md)
 
-## 🗺️ Roadmap
+### 🔥 Currently learning
+`<topic>`
 
-| Status | Topic |
-|:------:|-------|
-| ✅ | Terminal basics & file permissions |
-| 🚧 | Users & groups |
-| ⬜ | Package management (`apt`) |
-| ⬜ | Processes & systemd |
-| ⬜ | Networking commands |
-| ⬜ | Bash scripting |
-| ⬜ | SSH & server security |
+### 🏆 Done so far
+- [x] Terminal basics
+- [x] File permissions
+- [ ] Bash scripting *(next up!)*
 
-## 📁 What's inside
-```
-📦 linux-journey
- ┣ 📂 notes/      → what I learned (no jargon)
- ┣ 📂 labs/       → hands-on practice
- ┣ 📂 scripts/    → my Bash experiments
- ┗ 📄 cheatsheet.md
-```
+### 🎯 End goal
+Cloud/DevOps engineer who isn't scared of the terminal.
 
-## 💡 Quick taste
-```bash
-ls -la          # see everything, even hidden files
-chmod 755 file  # who can read / write / run
-grep "error" log.txt
-```
+<div align="center">
 
-## 📈 Progress
-![Progress](https://progress-bar.dev/25/?title=Linux&width=300)
+*Built with ☕ and a lot of `man` pages*
 
-## 🤝 Let's connect
-[![GitHub](https://img.shields.io/badge/GitHub-shrutipatil0314-181717?style=flat&logo=github)](https://github.com/shrutipatil0314)
-
-<p align="center">⭐ Star this repo if you're learning Linux too!</p>
-
+</div>
